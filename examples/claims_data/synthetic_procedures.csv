@@ -1,0 +1,16 @@
+procedure_code,procedure_description,specialty,fee,max_units_per_day
+PX-101,Standard consultation,general_practice,85.00,1
+PX-102,Extended consultation,general_practice,140.00,1
+PX-110,Vaccination,general_practice,35.00,2
+PX-201,"Therapy session, per 15 minutes",physiotherapy,32.00,8
+PX-202,Initial assessment,physiotherapy,110.00,1
+PX-301,Basic blood panel,diagnostics,48.00,1
+PX-302,"Imaging, single view",diagnostics,95.00,2
+PX-303,"Imaging, multiple views",diagnostics,180.00,1
+PX-401,Examination,dental,60.00,1
+PX-402,Filling,dental,150.00,4
+PX-403,Cleaning,dental,90.00,1
+PX-501,"Home visit, per hour",home_care,55.00,8
+PX-502,Care plan review,home_care,120.00,1
+PX-601,Skin examination,dermatology,100.00,1
+PX-602,Minor procedure,dermatology,210.00,2

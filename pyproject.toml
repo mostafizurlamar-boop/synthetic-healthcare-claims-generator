@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-healthcare-claims-generator"
+dynamic = ["version"]
+description = "Generate fictional healthcare claims with inserted test scenarios and score checks against the answer key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Public Payment Integrity Toolkit contributors" }]
+keywords = ["synthetic data", "healthcare claims", "test data", "payment integrity"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+]
+
+[project.urls]
+Repository = "https://github.com/mostafizurlamar-boop/synthetic-healthcare-claims-generator"
+"Parent project" = "https://github.com/mostafizurlamar-boop/public-payment-integrity-toolkit"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+synclaims = "synclaims.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "synclaims.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

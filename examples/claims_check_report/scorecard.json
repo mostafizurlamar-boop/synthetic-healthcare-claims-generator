@@ -1,0 +1,118 @@
+{
+  "data": {
+    "file": "examples/claims_data/synthetic_claims.csv",
+    "sha256": "a9116e71501225f6aca998fe682da186e03f77840b53ae5d9d4a86e42ff536db"
+  },
+  "notes": [],
+  "scorecard": {
+    "n_claims": 12308,
+    "n_inserted": 438,
+    "n_flagged_claims": 439,
+    "by_scenario": [
+      {
+        "scenario": "exact_duplicate",
+        "inserted": 60,
+        "found_by_matching_check": 60,
+        "share_found": 1.0,
+        "found_by_any_check": 60
+      },
+      {
+        "scenario": "near_duplicate",
+        "inserted": 40,
+        "found_by_matching_check": 40,
+        "share_found": 1.0,
+        "found_by_any_check": 40
+      },
+      {
+        "scenario": "excessive_units",
+        "inserted": 50,
+        "found_by_matching_check": 50,
+        "share_found": 1.0,
+        "found_by_any_check": 50
+      },
+      {
+        "scenario": "inflated_charge",
+        "inserted": 50,
+        "found_by_matching_check": 50,
+        "share_found": 1.0,
+        "found_by_any_check": 50
+      },
+      {
+        "scenario": "impossible_day",
+        "inserted": 208,
+        "found_by_matching_check": 208,
+        "share_found": 1.0,
+        "found_by_any_check": 208
+      },
+      {
+        "scenario": "submitted_before_service",
+        "inserted": 30,
+        "found_by_matching_check": 30,
+        "share_found": 1.0,
+        "found_by_any_check": 30
+      }
+    ],
+    "by_check": [
+      {
+        "check": "exact_duplicate",
+        "title": "Claim repeats an earlier claim in every field",
+        "target_scenario": "exact_duplicate",
+        "flagged": 61,
+        "in_target_scenario": 60,
+        "in_another_scenario": 0,
+        "not_in_any_scenario": 1
+      },
+      {
+        "check": "near_duplicate",
+        "title": "Same patient, provider, date and procedure billed again",
+        "target_scenario": "near_duplicate",
+        "flagged": 40,
+        "in_target_scenario": 40,
+        "in_another_scenario": 0,
+        "not_in_any_scenario": 0
+      },
+      {
+        "check": "excessive_units",
+        "title": "Units above the plausible daily maximum",
+        "target_scenario": "excessive_units",
+        "flagged": 50,
+        "in_target_scenario": 50,
+        "in_another_scenario": 0,
+        "not_in_any_scenario": 0
+      },
+      {
+        "check": "inflated_charge",
+        "title": "Billed amount far above the fee schedule",
+        "target_scenario": "inflated_charge",
+        "flagged": 50,
+        "in_target_scenario": 50,
+        "in_another_scenario": 0,
+        "not_in_any_scenario": 0
+      },
+      {
+        "check": "provider_day_volume",
+        "title": "Provider billed an unusually large number of claims in one day",
+        "target_scenario": "impossible_day",
+        "flagged": 208,
+        "in_target_scenario": 208,
+        "in_another_scenario": 0,
+        "not_in_any_scenario": 0
+      },
+      {
+        "check": "submitted_before_service",
+        "title": "Submission date earlier than service date",
+        "target_scenario": "submitted_before_service",
+        "flagged": 30,
+        "in_target_scenario": 30,
+        "in_another_scenario": 0,
+        "not_in_any_scenario": 0
+      }
+    ]
+  },
+  "environment": {
+    "synthetic-healthcare-claims-generator": "0.1.0",
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  }
+}

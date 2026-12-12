@@ -1,0 +1,440 @@
+claim_id,check,explanation
+C0000036,submitted_before_service,Submitted 9 day(s) before the service date.
+C0000141,excessive_units,8 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0000163,excessive_units,3 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0000169,submitted_before_service,Submitted 7 day(s) before the service date.
+C0000338,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0000403,submitted_before_service,Submitted 6 day(s) before the service date.
+C0000597,inflated_charge,"Billed 911.47, which is 7.6 times the fee-schedule amount for the procedure and units."
+C0000614,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0000654,inflated_charge,"Billed 486.22, which is 5.7 times the fee-schedule amount for the procedure and units."
+C0000673,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0000708,submitted_before_service,Submitted 1 day(s) before the service date.
+C0000720,excessive_units,40 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0000800,submitted_before_service,Submitted 7 day(s) before the service date.
+C0000951,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0001020,submitted_before_service,Submitted 7 day(s) before the service date.
+C0001026,excessive_units,40 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0001073,inflated_charge,"Billed 438.11, which is 8.0 times the fee-schedule amount for the procedure and units."
+C0001249,submitted_before_service,Submitted 5 day(s) before the service date.
+C0001359,inflated_charge,"Billed 315.14, which is 6.6 times the fee-schedule amount for the procedure and units."
+C0001405,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0001450,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0001508,submitted_before_service,Submitted 10 day(s) before the service date.
+C0001583,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0001635,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0001714,excessive_units,8 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0001730,inflated_charge,"Billed 286.26, which is 4.8 times the fee-schedule amount for the procedure and units."
+C0001904,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0001943,excessive_units,4 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0001945,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0001979,inflated_charge,"Billed 769.97, which is 7.0 times the fee-schedule amount for the procedure and units."
+C0001988,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0002089,excessive_units,64 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0002090,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0002119,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0002203,inflated_charge,"Billed 1,410.47, which is 6.7 times the fee-schedule amount for the procedure and units."
+C0002230,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0002265,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0002271,inflated_charge,"Billed 778.58, which is 5.6 times the fee-schedule amount for the procedure and units."
+C0002289,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0002355,inflated_charge,"Billed 689.00, which is 6.9 times the fee-schedule amount for the procedure and units."
+C0002358,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0002396,submitted_before_service,Submitted 7 day(s) before the service date.
+C0002502,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0002587,excessive_units,32 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0002623,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002624,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002625,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002626,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002627,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002660,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002661,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002699,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002700,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002722,excessive_units,24 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0002775,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002800,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002801,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002823,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0002831,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002832,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002837,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0002881,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002882,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002909,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002910,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002944,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002973,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0002974,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003010,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0003045,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003084,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003096,inflated_charge,"Billed 231.42, which is 7.2 times the fee-schedule amount for the procedure and units."
+C0003116,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003117,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003123,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0003135,submitted_before_service,Submitted 6 day(s) before the service date.
+C0003146,inflated_charge,"Billed 442.13, which is 5.2 times the fee-schedule amount for the procedure and units."
+C0003150,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003151,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003152,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003154,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0003183,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003184,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003185,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003213,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003214,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003215,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003239,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003240,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003241,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003258,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0003276,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003313,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003315,inflated_charge,"Billed 838.58, which is 4.0 times the fee-schedule amount for the procedure and units."
+C0003341,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003342,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003359,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0003364,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003402,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003403,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003424,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0003432,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003459,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0003462,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003494,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003495,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003496,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003517,excessive_units,7 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0003529,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003530,provider_day_volume,The provider billed 51 claims for this service date; the check flags more than 40.
+C0003533,excessive_units,3 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0003559,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0003599,inflated_charge,"Billed 255.88, which is 7.3 times the fee-schedule amount for the procedure and units."
+C0003809,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0003968,excessive_units,4 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0004010,excessive_units,48 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0004034,excessive_units,14 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0004054,inflated_charge,"Billed 1,020.25, which is 4.6 times the fee-schedule amount for the procedure and units."
+C0004160,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0004210,inflated_charge,"Billed 1,315.81, which is 6.3 times the fee-schedule amount for the procedure and units."
+C0004416,inflated_charge,"Billed 402.63, which is 3.7 times the fee-schedule amount for the procedure and units."
+C0004486,excessive_units,3 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0004562,submitted_before_service,Submitted 6 day(s) before the service date.
+C0004662,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0004684,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004685,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004686,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004716,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004717,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004718,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004719,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004758,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0004782,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004783,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004823,inflated_charge,"Billed 3,005.71, which is 7.2 times the fee-schedule amount for the procedure and units."
+C0004829,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004830,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004831,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004860,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004899,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004900,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004932,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004934,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0004945,excessive_units,5 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0004965,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004966,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004967,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004997,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0004998,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005063,inflated_charge,"Billed 701.53, which is 8.3 times the fee-schedule amount for the procedure and units."
+C0005066,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005067,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005073,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0005081,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0005115,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0005130,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005131,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005155,excessive_units,5 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0005161,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005183,excessive_units,8 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0005193,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005217,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005218,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005237,submitted_before_service,Submitted 6 day(s) before the service date.
+C0005246,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005247,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005248,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005249,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005260,inflated_charge,"Billed 552.05, which is 5.5 times the fee-schedule amount for the procedure and units."
+C0005281,excessive_units,32 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0005282,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005283,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005284,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005285,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005313,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005314,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005315,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005316,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005375,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005376,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005377,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005476,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005503,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0005514,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005546,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005547,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005552,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0005573,submitted_before_service,Submitted 1 day(s) before the service date.
+C0005576,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005577,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005578,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005606,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005642,provider_day_volume,The provider billed 53 claims for this service date; the check flags more than 40.
+C0005729,inflated_charge,"Billed 706.05, which is 3.9 times the fee-schedule amount for the procedure and units."
+C0005856,inflated_charge,"Billed 474.67, which is 6.8 times the fee-schedule amount for the procedure and units."
+C0006132,inflated_charge,"Billed 2,907.16, which is 6.5 times the fee-schedule amount for the procedure and units."
+C0006161,inflated_charge,"Billed 516.93, which is 6.1 times the fee-schedule amount for the procedure and units."
+C0006215,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0006290,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0006368,submitted_before_service,Submitted 7 day(s) before the service date.
+C0006373,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0006413,inflated_charge,"Billed 595.46, which is 7.0 times the fee-schedule amount for the procedure and units."
+C0006429,submitted_before_service,Submitted 7 day(s) before the service date.
+C0006456,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0006467,excessive_units,64 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0006577,inflated_charge,"Billed 812.65, which is 4.9 times the fee-schedule amount for the procedure and units."
+C0006595,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0006767,inflated_charge,"Billed 772.82, which is 8.1 times the fee-schedule amount for the procedure and units."
+C0006785,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0006802,inflated_charge,"Billed 779.50, which is 6.5 times the fee-schedule amount for the procedure and units."
+C0006872,submitted_before_service,Submitted 7 day(s) before the service date.
+C0006874,inflated_charge,"Billed 1,151.65, which is 7.0 times the fee-schedule amount for the procedure and units."
+C0006877,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0006878,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0006886,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0006912,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0006917,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0006949,inflated_charge,"Billed 788.32, which is 5.6 times the fee-schedule amount for the procedure and units."
+C0007018,submitted_before_service,Submitted 3 day(s) before the service date.
+C0007069,excessive_units,3 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0007075,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007127,excessive_units,3 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0007131,excessive_units,10 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0007138,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0007159,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007227,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0007270,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007275,inflated_charge,"Billed 620.80, which is 5.2 times the fee-schedule amount for the procedure and units."
+C0007323,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0007344,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007371,inflated_charge,"Billed 787.18, which is 6.6 times the fee-schedule amount for the procedure and units."
+C0007418,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007424,excessive_units,5 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0007511,excessive_units,3 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0007573,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007605,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007616,excessive_units,48 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0007739,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0007825,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007858,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0007892,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007906,submitted_before_service,Submitted 4 day(s) before the service date.
+C0007916,inflated_charge,"Billed 1,057.15, which is 7.6 times the fee-schedule amount for the procedure and units."
+C0007945,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0007965,inflated_charge,"Billed 3,098.01, which is 6.9 times the fee-schedule amount for the procedure and units."
+C0007984,inflated_charge,"Billed 1,057.33, which is 7.6 times the fee-schedule amount for the procedure and units."
+C0007994,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0008074,inflated_charge,"Billed 173.95, which is 5.0 times the fee-schedule amount for the procedure and units."
+C0008145,inflated_charge,"Billed 410.51, which is 5.9 times the fee-schedule amount for the procedure and units."
+C0008165,inflated_charge,"Billed 446.81, which is 4.5 times the fee-schedule amount for the procedure and units."
+C0008205,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0008248,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0008261,submitted_before_service,Submitted 1 day(s) before the service date.
+C0008304,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0008305,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0008313,inflated_charge,"Billed 1,130.20, which is 5.4 times the fee-schedule amount for the procedure and units."
+C0008510,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0008530,excessive_units,16 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0008616,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0008821,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0008822,inflated_charge,"Billed 304.63, which is 5.1 times the fee-schedule amount for the procedure and units."
+C0008901,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0008913,inflated_charge,"Billed 372.30, which is 4.1 times the fee-schedule amount for the procedure and units."
+C0008962,excessive_units,4 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0008981,excessive_units,8 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0009028,inflated_charge,"Billed 446.32, which is 5.3 times the fee-schedule amount for the procedure and units."
+C0009050,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0009229,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0009230,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0009244,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0009274,excessive_units,8 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0009378,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0009435,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0009514,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0009614,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0009718,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0009735,submitted_before_service,Submitted 5 day(s) before the service date.
+C0009736,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0009758,submitted_before_service,Submitted 3 day(s) before the service date.
+C0009759,submitted_before_service,Submitted 10 day(s) before the service date.
+C0009897,excessive_units,4 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0009912,submitted_before_service,Submitted 2 day(s) before the service date.
+C0010076,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0010113,submitted_before_service,Submitted 3 day(s) before the service date.
+C0010142,inflated_charge,"Billed 886.54, which is 8.1 times the fee-schedule amount for the procedure and units."
+C0010151,excessive_units,4 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0010168,inflated_charge,"Billed 519.89, which is 5.8 times the fee-schedule amount for the procedure and units."
+C0010195,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0010198,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0010499,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0010547,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0010680,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0010687,excessive_units,32 units billed; the reference table gives a plausible daily maximum of 8 for this procedure.
+C0010854,submitted_before_service,Submitted 5 day(s) before the service date.
+C0010891,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0010968,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011096,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011108,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011109,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011121,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011126,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011157,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011158,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011163,submitted_before_service,Submitted 1 day(s) before the service date.
+C0011191,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011206,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011229,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011230,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011231,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011236,submitted_before_service,Submitted 2 day(s) before the service date.
+C0011256,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011286,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011287,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011288,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011326,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011327,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011328,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011329,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011334,inflated_charge,"Billed 1,379.35, which is 7.7 times the fee-schedule amount for the procedure and units."
+C0011350,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0011355,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011366,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011367,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011368,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011369,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011370,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011381,submitted_before_service,Submitted 4 day(s) before the service date.
+C0011382,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0011407,excessive_units,12 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0011409,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011410,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011411,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011412,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011445,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011446,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011447,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011457,submitted_before_service,Submitted 3 day(s) before the service date.
+C0011464,inflated_charge,"Billed 711.80, which is 7.4 times the fee-schedule amount for the procedure and units."
+C0011504,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011535,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011536,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011564,submitted_before_service,Submitted 1 day(s) before the service date.
+C0011580,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011609,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011610,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011611,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011652,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011653,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011654,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011665,excessive_units,5 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0011685,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011714,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011715,excessive_units,8 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0011717,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011732,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011733,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0011739,inflated_charge,"Billed 351.82, which is 7.3 times the fee-schedule amount for the procedure and units."
+C0011748,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011749,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011770,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011789,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011801,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011802,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011803,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011816,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011817,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011818,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011819,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011839,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011840,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011849,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011869,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011895,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011898,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0011910,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011925,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011939,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011940,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011941,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011959,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011960,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011964,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011965,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011966,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011985,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011986,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0011990,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0011991,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0011993,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011994,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0011995,provider_day_volume,The provider billed 58 claims for this service date; the check flags more than 40.
+C0012004,inflated_charge,"Billed 1,328.52, which is 6.3 times the fee-schedule amount for the procedure and units."
+C0012012,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012017,inflated_charge,"Billed 1,115.06, which is 8.0 times the fee-schedule amount for the procedure and units."
+C0012022,inflated_charge,"Billed 460.87, which is 5.4 times the fee-schedule amount for the procedure and units."
+C0012050,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012071,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012086,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012098,inflated_charge,"Billed 1,237.98, which is 6.9 times the fee-schedule amount for the procedure and units."
+C0012126,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012142,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0012144,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012145,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012151,excessive_units,8 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0012160,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012161,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012162,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012163,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012181,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012182,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012194,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012197,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0012209,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012210,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012211,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012212,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012225,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012234,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012240,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012241,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012242,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012246,excessive_units,6 units billed; the reference table gives a plausible daily maximum of 1 for this procedure.
+C0012248,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0012258,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012259,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012260,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012270,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012279,excessive_units,12 units billed; the reference table gives a plausible daily maximum of 2 for this procedure.
+C0012282,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012283,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012284,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012287,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012288,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012294,provider_day_volume,The provider billed 46 claims for this service date; the check flags more than 40.
+C0012304,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0012305,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0012306,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
+C0012307,exact_duplicate,"An earlier claim has the same patient, provider, service date, procedure, units and billed amount."
+C0012308,near_duplicate,"An earlier claim has the same patient, provider, service date and procedure, with different units or billed amount."
